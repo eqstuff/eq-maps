@@ -38,12 +38,15 @@ tools/
   build_guide.py            interactive diagram + floor plans + routes.json
   build_routes_page.py      matrix / cheat-sheet page
   analyze_levels.py         step 1 for a new zone: find floor heights, stairs, labels
+  plot_floor.py             draw one floor with a grid, to read coordinates off
+  validate.py               repeatable checks: config, data, graph, output, browser, regression, spot-check card
   debug_grids.py            picture of the computed walkable areas (for when a room is unreachable)
   fetch_maps.sh             get the source maps
 docs/
   DESIGN.md                 the idea, goals, architecture, algorithms, decisions
   MAP_FORMAT.md             Map file format (Good's and Brewall's) and coordinate conventions
-  ADAPTING.md               checklist for mapping another zone
+  PIPELINE.md               every step of making a guide, classed as script / AI / human, with its validation gate
+  ADAPTING.md               short checklist for mapping another zone
   LESSONS.md                what went wrong while building it, and the fixes
 site/                       built output (what GitHub Pages serves)
 CLAUDE.md                   orientation notes for AI-assisted sessions

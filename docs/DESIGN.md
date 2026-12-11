@@ -43,6 +43,8 @@ All zone-specific knowledge (floor heights, names, which labels are rooms, notes
 
 ### Stage 2: walkable areas and routes (`route.py`)
 
+> Grid mode, described first below, is used only when a zone sets `STRAIGHT_ROUTES = False`. Good's maps run in straight-line mode with hand-divided floors (see the recipe near the end), and later pages (units, corridors as places) are built on that.
+
 Rooms are *labels*, not polygons, so a route needs a notion of "walkable". For each floor a 1-unit grid is built:
 
 1. **Walls**: flat segments rasterised, dilated 3×3 so diagonal gaps can't leak.

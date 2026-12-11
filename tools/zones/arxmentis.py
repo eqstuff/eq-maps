@@ -262,3 +262,12 @@ ROUTES_LIMITS_NOTE = ("Directions are straight-line compass headings between the
 # Order of the room boxes inside a divided floor in the connections diagram (top to bottom).
 UNIT_ORDER = {0: ["Protarx Infusion Lab", "Central hub (ground)"], 80: ["Anetarx Armory", "North corridor", "Middle corridor", "Anetarx Central Study", "South corridor", "Anetarx Extraction Lab"],
               172: ["Penutarx Reanimation Ward", "Penutarx Stasis Lab", "Penutarx Junction"]}
+
+# Findings of tools/validate.py that were looked at and accepted (code, text in the message, reason).
+WAIVERS = [
+    ("D2", "level +45", "a landing: three wall lines is all Good's draws"),
+    ("D2", "level +105", "a landing folded into +85"),
+    ("D4", "S18 foot", "the +105 landing is barely drawn, so its ramp ends sit away from any wall"),
+    ("D3", "continues S19", "S19 is two flights; FLOOR_GRAPHS[172] attaches its landing via the Stasis Lab's west passage"),
+    ("G4", "Middle corridor -> South corridor", "the two corridors only meet through the Study or the Extraction Lab, so the detour is real"),
+]
